@@ -1,2 +1,0 @@
-Tactile FSR sensor
-Proximity
