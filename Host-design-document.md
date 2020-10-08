@@ -28,5 +28,4 @@ The device is powered exclusively via on-board USB port and doesn't have a built
 One cool feature of MIMOSA is that it is designed to be modular. Different modules can be the same (e.g. just tactile interfaces) or different (proxi, tactile, accelerometer etc.) and with 20 modules connected together (or "daisy-chained") one can build a full 19-button gamepad. Information on this is coming at a later time.
 
 # Mechanical Design
-
-
+The design is made to be 3D printed, it should be possible to prototype with standard FDM 3D-printers, and it was found that MJF/SLS with PA12 material 3D prints are very reliable and sufficient resolution for most end users.
