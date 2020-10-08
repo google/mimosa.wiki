@@ -14,11 +14,19 @@
 * USB/BLE MIDI input device
  
 # Tactile Sensor Element
+Tactile Sensor PN [FSR Model 406 Short](https://www.interlinkelectronics.com/fsr-400-series). Tactile sensor has [it's own page](https://github.com/google/mimosa/wiki/Host-tactile-interface) with the first order characterization. The datasheet is [available from the manufacturer](https://www.interlinkelectronics.com/request-data-sheets) upon request.
 
 # Electrical Design
+Block diagram: 
+![MIMOSA host block diagram](https://github.com/google/mimosa/blob/master/img/mimosa_host_block_diagram.jpg)
+
+[Schematics](https://github.com/google/mimosa/blob/master/host/docs/mimosa_host_fsr_schematics_pcb.pdf)
 ## Device Power
-## Communication Latency
+The device is powered exclusively via on-board USB port and doesn't have a built-in battery at this time. For stand-alone operation a battery bank can be to power the device.
+
 ## Daisy Chaining
+One cool feature of MIMOSA is that it is designed to be modular. Different modules can be the same (e.g. just tactile interfaces) or different (proxi, tactile, accelerometer etc.) and with 20 modules connected together (or "daisy-chained") one can build a full 19-button gamepad. Information on this is coming at a later time.
 
 # Mechanical Design
+
 
