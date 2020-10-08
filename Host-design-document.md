@@ -19,6 +19,7 @@ Tactile Sensor PN [FSR Model 406 Short](https://www.interlinkelectronics.com/fsr
 # Electrical Design
 Block diagram: 
 ![MIMOSA host block diagram](https://github.com/google/mimosa/blob/master/img/mimosa_host_block_diagram.jpg)
+One thing to note is that we choose to use pre-certified module for the Bluetooth NINA-B302 from uBlox, as it significantly simplifies electrical design and antenna matching requirements, as well as provides all certifications needed for device distribution in major markets.
 
 [Schematics](https://github.com/google/mimosa/blob/master/host/docs/mimosa_host_fsr_schematics_pcb.pdf)
 ## Device Power
